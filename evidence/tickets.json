@@ -13,7 +13,7 @@
       "A02:2021 - Cryptographic Failures"
     ],
     "id": "92d399f1e2",
-    "status": "OPEN",
+    "status": "REJECTED",
     "detected_at": "2026-11-27T05:23:05.080048+00:00"
   },
   {
@@ -32,7 +32,7 @@
       "A05:2025 - Injection"
     ],
     "id": "14c40c4afe",
-    "status": "OPEN",
+    "status": "REJECTED",
     "detected_at": "2026-11-27T05:23:05.080048+00:00"
   },
   {
@@ -51,7 +51,7 @@
       "A05:2025 - Injection"
     ],
     "id": "1818a825b3",
-    "status": "OPEN",
+    "status": "APPROVED",
     "detected_at": "2026-11-27T05:23:05.080048+00:00"
   },
   {
@@ -70,7 +70,7 @@
       "A05:2025 - Injection"
     ],
     "id": "41a985e07a",
-    "status": "OPEN",
+    "status": "DUPLICATE",
     "detected_at": "2026-11-27T05:23:05.080048+00:00"
   },
   {
@@ -89,7 +89,7 @@
       "A05:2025 - Injection"
     ],
     "id": "38481f3fd5",
-    "status": "OPEN",
+    "status": "DUPLICATE",
     "detected_at": "2026-11-27T05:23:05.080048+00:00"
   },
   {
@@ -108,7 +108,7 @@
       "A08:2025 - Software or Data Integrity Failures"
     ],
     "id": "064a67f727",
-    "status": "OPEN",
+    "status": "APPROVED",
     "detected_at": "2026-11-27T05:23:05.080048+00:00"
   },
   {
@@ -127,7 +127,7 @@
       "A04:2025 - Cryptographic Failures"
     ],
     "id": "b14d6321d7",
-    "status": "OPEN",
+    "status": "APPROVED",
     "detected_at": "2026-11-27T05:23:05.080048+00:00"
   },
   {
@@ -146,7 +146,7 @@
       "A04:2025 - Cryptographic Failures"
     ],
     "id": "1c9e3561d0",
-    "status": "OPEN",
+    "status": "DUPLICATE",
     "detected_at": "2026-11-27T05:23:05.080048+00:00"
   },
   {
@@ -163,7 +163,7 @@
       "A06:2017 - Security Misconfiguration"
     ],
     "id": "731f897acd",
-    "status": "OPEN",
+    "status": "APPROVED",
     "detected_at": "2026-11-27T05:23:05.080048+00:00"
   }
 ]
