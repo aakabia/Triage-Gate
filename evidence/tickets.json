@@ -51,8 +51,9 @@
       "A05:2025 - Injection"
     ],
     "id": "1818a825b3",
-    "status": "APPROVED",
-    "detected_at": "2026-11-27T05:23:05.080048+00:00"
+    "status": "CLOSED",
+    "detected_at": "2026-11-27T05:23:05.080048+00:00",
+    "closed_at": "2026-12-02T04:33:52.989350+00:00"
   },
   {
     "rule_id": "python.lang.security.dangerous-subprocess-use.dangerous-subprocess-use",
@@ -70,8 +71,9 @@
       "A05:2025 - Injection"
     ],
     "id": "41a985e07a",
-    "status": "DUPLICATE",
-    "detected_at": "2026-11-27T05:23:05.080048+00:00"
+    "status": "CLOSED",
+    "detected_at": "2026-11-27T05:23:05.080048+00:00",
+    "closed_at": "2026-12-02T04:33:52.989671+00:00"
   },
   {
     "rule_id": "python.lang.security.audit.subprocess-shell-true.subprocess-shell-true",
@@ -89,8 +91,9 @@
       "A05:2025 - Injection"
     ],
     "id": "38481f3fd5",
-    "status": "DUPLICATE",
-    "detected_at": "2026-11-27T05:23:05.080048+00:00"
+    "status": "CLOSED",
+    "detected_at": "2026-11-27T05:23:05.080048+00:00",
+    "closed_at": "2026-12-02T04:33:52.989694+00:00"
   },
   {
     "rule_id": "python.lang.security.deserialization.avoid-pyyaml-load.avoid-pyyaml-load",
@@ -108,8 +111,9 @@
       "A08:2025 - Software or Data Integrity Failures"
     ],
     "id": "064a67f727",
-    "status": "APPROVED",
-    "detected_at": "2026-11-27T05:23:05.080048+00:00"
+    "status": "CLOSED",
+    "detected_at": "2026-11-27T05:23:05.080048+00:00",
+    "closed_at": "2026-12-02T04:33:52.989703+00:00"
   },
   {
     "rule_id": "python.lang.security.insecure-hash-algorithms-md5.insecure-hash-algorithm-md5",
@@ -127,8 +131,9 @@
       "A04:2025 - Cryptographic Failures"
     ],
     "id": "b14d6321d7",
-    "status": "APPROVED",
-    "detected_at": "2026-11-27T05:23:05.080048+00:00"
+    "status": "CLOSED",
+    "detected_at": "2026-11-27T05:23:05.080048+00:00",
+    "closed_at": "2026-12-02T04:33:52.989710+00:00"
   },
   {
     "rule_id": "python.lang.security.audit.md5-used-as-password.md5-used-as-password",
@@ -146,8 +151,9 @@
       "A04:2025 - Cryptographic Failures"
     ],
     "id": "1c9e3561d0",
-    "status": "DUPLICATE",
-    "detected_at": "2026-11-27T05:23:05.080048+00:00"
+    "status": "CLOSED",
+    "detected_at": "2026-11-27T05:23:05.080048+00:00",
+    "closed_at": "2026-12-02T04:33:52.989717+00:00"
   },
   {
     "rule_id": "python.flask.security.audit.debug-enabled.debug-enabled",
@@ -163,7 +169,8 @@
       "A06:2017 - Security Misconfiguration"
     ],
     "id": "731f897acd",
-    "status": "APPROVED",
-    "detected_at": "2026-11-27T05:23:05.080048+00:00"
+    "status": "CLOSED",
+    "detected_at": "2026-11-27T05:23:05.080048+00:00",
+    "closed_at": "2026-12-02T04:33:52.989723+00:00"
   }
 ]
