@@ -1,0 +1,26 @@
+name: Triage Gate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Semgrep
+        run: pip install semgrep==1.186.0
+
+      - name: Scan the app
+        run: semgrep scan --config flask-exposed-secret.yaml --config p/python --json --output evidence/scan_after.json target_app
+
+      - name: Run the gate
+        run: python triage/gate.py
