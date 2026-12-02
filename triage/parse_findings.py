@@ -1,5 +1,7 @@
 import json 
+from pathlib import Path
 
+BEFORE_FILE = Path(__file__).resolve().parent.parent / "evidence" / "scan_before.json"
 
 
 
@@ -14,10 +16,10 @@ def as_list(value):
 
 
 
-def parse_data():
+def parse_data(scan_file=BEFORE_FILE):
 
     # use with open to safely open and load our json file using json.load 
-    with open("../evidence/scan_before.json", "r", encoding= "utf-8") as f:
+    with open(scan_file, "r", encoding= "utf-8") as f:
         data = json.load(f)
 
     # extract the result key for easier parsing 
