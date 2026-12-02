@@ -29,14 +29,22 @@ def get_user():
 def ping():
     host = request.args.get("host", "localhost")
     # ISSUE 3: command injection (shell=True with user input)
-    result = subprocess.run("ping -c 1 " + host, shell=True, capture_output=True)
+    import re, ipaddress
+    try:
+        ipaddress.ip_address(host)
+        valid = True
+    except ValueError:
+        valid = bool(re.fullmatch(r"[A-Za-z0-9]([A-Za-z0-9.-]{0,251}[A-Za-z0-9])?", host))
+    if not valid:
+        return {"error": "invalid host"}, 400
+    result = subprocess.run(["ping", "-c", "1", "--", host], shell=False, capture_output=True, timeout=10)
     return result.stdout.decode()
 
 
 @app.route("/config", methods=["POST"])
 def load_config():
     # ISSUE 4: unsafe YAML loading
-    data = yaml.load(request.data, Loader=yaml.Loader)
+    data = yaml.safe_load(request.data)
     return {"loaded": str(data)}
 
 
@@ -44,9 +52,11 @@ def load_config():
 def register():
     password = request.form.get("password", "")
     # ISSUE 5: weak hashing for passwords
-    hashed = hashlib.md5(password.encode()).hexdigest()
+    salt = __import__("os").urandom(16)
+    hashed = salt.hex() + "$" + hashlib.scrypt(password.encode(), salt=salt, n=2**14, r=8, p=1).hex()
     return {"hash": hashed}
 
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    import os
+    app.run(debug=os.environ.get("FLASK_DEBUG", "0") == "1", host="127.0.0.1")
