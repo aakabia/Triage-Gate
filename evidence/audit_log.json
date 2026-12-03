@@ -2,73 +2,73 @@
   {
     "ticket_id": "92d399f1e2",
     "decision": "rejected",
-    "reason": "please use .env file and with the dotenv dependency.",
-    "ai_fix": "import os\n\napp = Flask(__name__)\n\n# Load the secret key from the environment; fails fast if it is not set.\napp.config[\"SECRET_KEY\"] = os.environ[\"FLASK_SECRET_KEY\"]",
-    "reviewer": "aziz",
-    "decided_at": "2026-12-02T00:41:22.149610+00:00"
+    "reason": "please use a env file and use the dot env dependency.",
+    "ai_fix": "import os\n\napp = Flask(__name__)\n\n# Load the secret from the environment (never commit it to source control)\napp.config[\"SECRET_KEY\"] = os.environ[\"FLASK_SECRET_KEY\"]",
+    "reviewer": "Aziz",
+    "decided_at": "2026-12-03T00:36:32.644645+00:00"
   },
   {
     "ticket_id": "14c40c4afe",
     "decision": "rejected",
-    "reason": "please use parameterized queries and use the parameter within the execute function.",
-    "ai_fix": "    query = \"SELECT * FROM users WHERE name = ?\"",
-    "reviewer": "aziz",
-    "decided_at": "2026-12-02T00:41:50.797353+00:00"
+    "reason": "please use paramertized queries and pass that parameter to the execute method",
+    "ai_fix": "    query = \"SELECT * FROM users WHERE name = ?\"  # NOTE: also change next line to: db.execute(query, (username,))",
+    "reviewer": "Aziz",
+    "decided_at": "2026-12-03T00:37:36.050935+00:00"
   },
   {
     "ticket_id": "1818a825b3",
     "decision": "approved",
     "reason": "",
-    "ai_fix": "    import re, ipaddress\n    try:\n        ipaddress.ip_address(host)\n        valid = True\n    except ValueError:\n        valid = bool(re.fullmatch(r\"[A-Za-z0-9]([A-Za-z0-9.-]{0,251}[A-Za-z0-9])?\", host))\n    if not valid:\n        return {\"error\": \"invalid host\"}, 400\n    result = subprocess.run([\"ping\", \"-c\", \"1\", \"--\", host], shell=False, capture_output=True, timeout=10)",
-    "reviewer": "aziz",
-    "decided_at": "2026-12-02T00:41:52.505091+00:00"
+    "ai_fix": "    result = subprocess.run([\"ping\", \"-c\", \"1\", \"--\", host], shell=False, capture_output=True, timeout=10)",
+    "reviewer": "Aziz",
+    "decided_at": "2026-12-03T00:37:58.424826+00:00"
   },
   {
     "ticket_id": "41a985e07a",
     "decision": "duplicate",
     "reason": "duplicate of 1818a825b3",
-    "ai_fix": "    result = subprocess.run([\"ping\", \"-c\", \"1\", \"--\", host], shell=False, capture_output=True, timeout=10)",
-    "reviewer": "aziz",
-    "decided_at": "2026-12-02T00:41:52.506019+00:00"
+    "ai_fix": "    result = subprocess.run([\"ping\", \"-c\", \"1\", \"--\", host], shell=False, capture_output=True, timeout=10) if not host.startswith(\"-\") else (_ for _ in ()).throw(ValueError(\"invalid host\"))",
+    "reviewer": "Aziz",
+    "decided_at": "2026-12-03T00:37:58.425456+00:00"
   },
   {
     "ticket_id": "38481f3fd5",
     "decision": "duplicate",
     "reason": "duplicate of 1818a825b3",
     "ai_fix": "    result = subprocess.run([\"ping\", \"-c\", \"1\", \"--\", host], shell=False, capture_output=True, timeout=10)",
-    "reviewer": "aziz",
-    "decided_at": "2026-12-02T00:41:52.506672+00:00"
+    "reviewer": "Aziz",
+    "decided_at": "2026-12-03T00:37:58.426057+00:00"
   },
   {
     "ticket_id": "064a67f727",
     "decision": "approved",
     "reason": "",
     "ai_fix": "    data = yaml.safe_load(request.data)",
-    "reviewer": "aziz",
-    "decided_at": "2026-12-02T00:41:56.654148+00:00"
+    "reviewer": "Aziz",
+    "decided_at": "2026-12-03T00:38:19.277979+00:00"
   },
   {
     "ticket_id": "b14d6321d7",
     "decision": "approved",
     "reason": "",
-    "ai_fix": "    salt = __import__(\"os\").urandom(16)\n    hashed = salt.hex() + \"$\" + hashlib.scrypt(password.encode(), salt=salt, n=2**14, r=8, p=1).hex()",
-    "reviewer": "aziz",
-    "decided_at": "2026-12-02T00:42:04.790480+00:00"
+    "ai_fix": "    hashed = (lambda salt: salt.hex() + \"$\" + hashlib.scrypt(password.encode(), salt=salt, n=2**14, r=8, p=1).hex())(__import__(\"os\").urandom(16))",
+    "reviewer": "Aziz",
+    "decided_at": "2026-12-03T00:38:23.868248+00:00"
   },
   {
     "ticket_id": "1c9e3561d0",
     "decision": "duplicate",
     "reason": "duplicate of b14d6321d7",
     "ai_fix": "    salt = __import__(\"os\").urandom(16)\n    hashed = salt.hex() + \"$\" + hashlib.scrypt(password.encode(), salt=salt, n=2**14, r=8, p=1).hex()",
-    "reviewer": "aziz",
-    "decided_at": "2026-12-02T00:42:04.791536+00:00"
+    "reviewer": "Aziz",
+    "decided_at": "2026-12-03T00:38:23.868995+00:00"
   },
   {
     "ticket_id": "731f897acd",
     "decision": "approved",
     "reason": "",
     "ai_fix": "    import os\n    app.run(debug=os.environ.get(\"FLASK_DEBUG\", \"0\") == \"1\", host=\"127.0.0.1\")",
-    "reviewer": "aziz",
-    "decided_at": "2026-12-02T00:42:07.229218+00:00"
+    "reviewer": "Aziz",
+    "decided_at": "2026-12-03T00:38:51.538590+00:00"
   }
 ]

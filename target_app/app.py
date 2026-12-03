@@ -29,14 +29,6 @@ def get_user():
 def ping():
     host = request.args.get("host", "localhost")
     # ISSUE 3: command injection (shell=True with user input)
-    import re, ipaddress
-    try:
-        ipaddress.ip_address(host)
-        valid = True
-    except ValueError:
-        valid = bool(re.fullmatch(r"[A-Za-z0-9]([A-Za-z0-9.-]{0,251}[A-Za-z0-9])?", host))
-    if not valid:
-        return {"error": "invalid host"}, 400
     result = subprocess.run(["ping", "-c", "1", "--", host], shell=False, capture_output=True, timeout=10)
     return result.stdout.decode()
 
@@ -52,8 +44,7 @@ def load_config():
 def register():
     password = request.form.get("password", "")
     # ISSUE 5: weak hashing for passwords
-    salt = __import__("os").urandom(16)
-    hashed = salt.hex() + "$" + hashlib.scrypt(password.encode(), salt=salt, n=2**14, r=8, p=1).hex()
+    hashed = (lambda salt: salt.hex() + "$" + hashlib.scrypt(password.encode(), salt=salt, n=2**14, r=8, p=1).hex())(__import__("os").urandom(16))
     return {"hash": hashed}
 
 

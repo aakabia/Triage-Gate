@@ -14,7 +14,7 @@
     ],
     "id": "92d399f1e2",
     "status": "REJECTED",
-    "detected_at": "2026-11-27T05:23:05.080048+00:00"
+    "detected_at": "2026-12-03T00:33:42.913877+00:00"
   },
   {
     "rule_id": "python.flask.security.injection.tainted-sql-string.tainted-sql-string",
@@ -33,7 +33,7 @@
     ],
     "id": "14c40c4afe",
     "status": "REJECTED",
-    "detected_at": "2026-11-27T05:23:05.080048+00:00"
+    "detected_at": "2026-12-03T00:33:42.913877+00:00"
   },
   {
     "rule_id": "python.flask.security.injection.subprocess-injection.subprocess-injection",
@@ -52,8 +52,8 @@
     ],
     "id": "1818a825b3",
     "status": "CLOSED",
-    "detected_at": "2026-11-27T05:23:05.080048+00:00",
-    "closed_at": "2026-12-02T04:33:52.989350+00:00"
+    "detected_at": "2026-12-03T00:33:42.913877+00:00",
+    "closed_at": "2026-12-03T00:44:30.546289+00:00"
   },
   {
     "rule_id": "python.lang.security.dangerous-subprocess-use.dangerous-subprocess-use",
@@ -72,8 +72,8 @@
     ],
     "id": "41a985e07a",
     "status": "CLOSED",
-    "detected_at": "2026-11-27T05:23:05.080048+00:00",
-    "closed_at": "2026-12-02T04:33:52.989671+00:00"
+    "detected_at": "2026-12-03T00:33:42.913877+00:00",
+    "closed_at": "2026-12-03T00:44:30.546512+00:00"
   },
   {
     "rule_id": "python.lang.security.audit.subprocess-shell-true.subprocess-shell-true",
@@ -92,8 +92,8 @@
     ],
     "id": "38481f3fd5",
     "status": "CLOSED",
-    "detected_at": "2026-11-27T05:23:05.080048+00:00",
-    "closed_at": "2026-12-02T04:33:52.989694+00:00"
+    "detected_at": "2026-12-03T00:33:42.913877+00:00",
+    "closed_at": "2026-12-03T00:44:30.546581+00:00"
   },
   {
     "rule_id": "python.lang.security.deserialization.avoid-pyyaml-load.avoid-pyyaml-load",
@@ -112,8 +112,8 @@
     ],
     "id": "064a67f727",
     "status": "CLOSED",
-    "detected_at": "2026-11-27T05:23:05.080048+00:00",
-    "closed_at": "2026-12-02T04:33:52.989703+00:00"
+    "detected_at": "2026-12-03T00:33:42.913877+00:00",
+    "closed_at": "2026-12-03T00:44:30.546770+00:00"
   },
   {
     "rule_id": "python.lang.security.insecure-hash-algorithms-md5.insecure-hash-algorithm-md5",
@@ -132,8 +132,8 @@
     ],
     "id": "b14d6321d7",
     "status": "CLOSED",
-    "detected_at": "2026-11-27T05:23:05.080048+00:00",
-    "closed_at": "2026-12-02T04:33:52.989710+00:00"
+    "detected_at": "2026-12-03T00:33:42.913877+00:00",
+    "closed_at": "2026-12-03T00:44:30.547342+00:00"
   },
   {
     "rule_id": "python.lang.security.audit.md5-used-as-password.md5-used-as-password",
@@ -152,8 +152,8 @@
     ],
     "id": "1c9e3561d0",
     "status": "CLOSED",
-    "detected_at": "2026-11-27T05:23:05.080048+00:00",
-    "closed_at": "2026-12-02T04:33:52.989717+00:00"
+    "detected_at": "2026-12-03T00:33:42.913877+00:00",
+    "closed_at": "2026-12-03T00:44:30.547563+00:00"
   },
   {
     "rule_id": "python.flask.security.audit.debug-enabled.debug-enabled",
@@ -170,7 +170,7 @@
     ],
     "id": "731f897acd",
     "status": "CLOSED",
-    "detected_at": "2026-11-27T05:23:05.080048+00:00",
-    "closed_at": "2026-12-02T04:33:52.989723+00:00"
+    "detected_at": "2026-12-03T00:33:42.913877+00:00",
+    "closed_at": "2026-12-03T00:44:30.547632+00:00"
   }
 ]
