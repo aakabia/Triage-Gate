@@ -25,9 +25,11 @@ for ticket in tickets:
     if ticket["status"] != "CLOSED":
         continue
 
+    # checking if ticket is marked as closed but not marked as approved or duplicate by a human from our audit log 
     if ticket["id"] not in approved_ids:
         problems.append(ticket["id"] + " closed without human approval")
 
+    # checking if our current ticket is marked as closed but still being reported in our scan after findings
     for finding in findings:
         if finding["rule_id"] == ticket["rule_id"] and finding["path"] == ticket["path"]:
             problems.append(ticket["id"] + " closed but still in the scan")
